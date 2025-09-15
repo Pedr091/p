@@ -1,0 +1,66 @@
+/* === Reset básico e corpo === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+header.navbar {
+  padding: 0.5rem 0;
+}
+
+.canvas-container {
+  max-width: 800px;
+  margin: 0 auto;
+  border: 2px solid #444;
+  background-color: #eef;
+  position: relative;
+}
+
+/* Canvas ocupa 100% se container menor */
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .canvas-container {
+    border: 1px solid #444;
+  }
+}
+
+/* Botões etc */
+.btn {
+  min-width: 120px;
+}
+
+/* Contraste alto (modo acessível) */
+.high-contrast body {
+  background-color: #000;
+  color: #fff;
+}
+
+.high-contrast header,
+.high-contrast footer {
+  background-color: #000;
+}
+
+.high-contrast .btn {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 2px solid #fff !important;
+}
+
+.high-contrast .canvas-container {
+  border-color: #fff;
+}
+
+/* Outros estilos se quiser */
